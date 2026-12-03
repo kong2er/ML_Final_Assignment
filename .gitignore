@@ -1,0 +1,13 @@
+/data/
+/checkpoints/
+/outputs/
+/runs/
+/.venv/
+/.env
+/.env.*
+/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.ckpt
+*.pt
+*.pth
